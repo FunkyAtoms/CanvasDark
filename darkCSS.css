@@ -1,0 +1,32 @@
+html[data-theme="dark"],
+html[data-theme="dark"] body,
+html[data-theme="dark"] #application,
+html[data-theme="dark"] #wrapper,
+html[data-theme="dark"] #main {
+    background-color: #1c1c1c !important;
+    color: #c3c3c3 !important;
+}
+
+html[data-theme="dark"] .ic-app-header,
+html[data-theme="dark"] .ic-app-header__main-navigation,
+html[data-theme="dark"] .navigation-tray-container,
+html[data-theme="dark"] .ic-NavMenu__tray {
+    background-color: #101010 !important;
+    border-right: 1px solid #333 !important;
+}
+
+html[data-theme="dark"] .ic-DashboardCard,
+html[data-theme="dark"] .ic-DashboardCard__box__container {
+    background-color: #252525 !important;
+    border: 1px solid #444 !important;
+}
+
+html[data-theme="dark"] img,
+html[data-theme="dark"] .ic-avatar,
+html[data-theme="dark"] video {
+    filter: none !important;
+}
+
+html[data-theme="dark"] a {
+    color: #4da3ff !important;
+}

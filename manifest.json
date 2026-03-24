@@ -1,0 +1,18 @@
+{
+  "manifest_version": 3,
+  "name": "Canvas Dark Mode",
+  "version": "1.0",
+  "permissions": ["storage"],
+  "action": {
+    "default_icon": "icon.png",
+    "default_popup": "CanDark.html"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://*.instructure.com/*"],
+      "css": ["darkCSS.css"],
+      "js": ["CanDark.js"],
+      "run_at": "document_start"
+    }
+  ]
+}
